@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 880" width="100%" role="img" aria-label="xvhuan works tree">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0d1321"/>
+    </linearGradient>
+    <linearGradient id="topbar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+    .br { font-size: 15px; fill: #334155; }
+    .root { font-size: 18px; font-weight: 700; fill: #f8fafc; }
+    .cat { font-size: 16.5px; font-weight: 600; fill: #22d3ee; }
+    .catG { font-size: 16.5px; font-weight: 600; fill: #34d399; }
+    .name { font-size: 15.5px; font-weight: 500; fill: #e2e8f0; }
+    .param { font-size: 14.5px; fill: #7dd3fc; }
+    .paramS { font-size: 13.5px; fill: #7dd3fc; }
+    .paramG { font-size: 14.5px; fill: #6ee7b7; }
+    .muted { font-size: 13px; fill: #64748b; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="899" height="879" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Terminal Top Bar -->
+  <path d="M 14 1 L 886 1 Q 899 1 899 14 L 899 44 L 1 44 L 1 14 Q 1 1 14 1 Z" fill="#0b1120"/>
+  <rect x="1" y="44" width="898" height="1" fill="#1e293b"/>
+  <rect x="14" y="1" width="872" height="2" fill="url(#topbar)" opacity="0.65"/>
+  <circle cx="26" cy="23" r="5.5" fill="#ef4444" opacity="0.78"/>
+  <circle cx="46" cy="23" r="5.5" fill="#f59e0b" opacity="0.78"/>
+  <circle cx="66" cy="23" r="5.5" fill="#10b981" opacity="0.78"/>
+  <text x="450" y="28" text-anchor="middle" class="mono muted">xvhuan — reverse engineering map</text>
+
+  <!-- Root -->
+  <text x="30" y="84" class="mono root">xvhuan</text>
+
+  <!-- 1. 字节系 -->
+  <text x="30" y="120" class="mono br">├──</text>
+  <text x="72" y="120" class="sans cat">字节系</text>
+  <text x="30" y="150" class="mono br">│   ├──</text>
+  <text x="112" y="150" class="sans name">抖音</text>
+  <text x="242" y="150" class="mono param">a_bogus · X-Bogus · 滑块 · 直播</text>
+  <text x="30" y="178" class="mono br">│   ├──</text>
+  <text x="112" y="178" class="mono name">TikTok Web</text>
+  <text x="242" y="178" class="mono param">X-Dynosaur · X-Gnarly · X-Bogus</text>
+  <text x="30" y="206" class="mono br">│   └──</text>
+  <text x="112" y="206" class="sans name">番茄 / 红果</text>
+  <text x="242" y="206" class="mono paramS">X-Gorgon · X-Argus · X-Ladon · X-Khronos · X-Helios · X-Medusa · X-Cylons</text>
+
+  <!-- 2. 微信 & 腾讯系 -->
+  <text x="30" y="244" class="mono br">├──</text>
+  <text x="72" y="244" class="sans catG">微信 &amp; 腾讯系</text>
+  <text x="30" y="274" class="mono br">│   ├──</text>
+  <text x="112" y="274" class="sans name">微信 PC</text>
+  <text x="242" y="274" class="sans paramG">完整客户端协议</text>
+  <text x="30" y="302" class="mono br">│   ├──</text>
+  <text x="112" y="302" class="sans name">微信小程序</text>
+  <text x="242" y="302" class="sans paramG">全链路协议</text>
+  <text x="30" y="330" class="mono br">│   └──</text>
+  <text x="112" y="330" class="sans name">腾讯系</text>
+  <text x="242" y="330" class="sans paramG">腾讯滑块</text>
+
+  <!-- 3. 淘系 & 阿里系 -->
+  <text x="30" y="368" class="mono br">├──</text>
+  <text x="72" y="368" class="sans cat">淘系 &amp; 阿里系</text>
+  <text x="30" y="398" class="mono br">│   ├──</text>
+  <text x="112" y="398" class="sans name">淘系 App</text>
+  <text x="242" y="398" class="mono param">x-sign · x-mini-wua · x-sgext · x-umt · wua</text>
+  <text x="30" y="426" class="mono br">│   └──</text>
+  <text x="112" y="426" class="sans name">阿里</text>
+  <text x="242" y="426" class="mono param">fireyejs · 滑块</text>
+
+  <!-- 4. 小红书 -->
+  <text x="30" y="464" class="mono br">├──</text>
+  <text x="72" y="464" class="sans catG">小红书</text>
+  <text x="30" y="494" class="mono br">│   ├──</text>
+  <text x="112" y="494" class="mono name">Web</text>
+  <text x="242" y="494" class="mono paramG">x-s · x-t · x-s-common · x-b3-traceid</text>
+  <text x="30" y="522" class="mono br">│   ├──</text>
+  <text x="112" y="522" class="mono name">App</text>
+  <text x="242" y="522" class="mono paramG">shield · x-mini-mua · x-mini-s1 · x-mini-gid</text>
+  <text x="30" y="550" class="mono br">│   └──</text>
+  <text x="112" y="550" class="sans name">验证码</text>
+  <text x="242" y="550" class="sans paramG">小红书验证码</text>
+
+  <!-- 5. 风控 & 验证码 -->
+  <text x="30" y="588" class="mono br">├──</text>
+  <text x="72" y="588" class="sans cat">风控 &amp; 验证码</text>
+  <text x="30" y="618" class="mono br">│   ├──</text>
+  <text x="112" y="618" class="mono name">Cloudflare</text>
+  <text x="242" y="618" class="sans param">3s 全流程验证</text>
+  <text x="30" y="646" class="mono br">│   ├──</text>
+  <text x="112" y="646" class="sans name">极验</text>
+  <text x="242" y="646" class="mono param">3 代 / 4 代 (w · lot_number · 滑块 · 点选)</text>
+  <text x="30" y="674" class="mono br">│   ├──</text>
+  <text x="112" y="674" class="sans name">网易易盾</text>
+  <text x="242" y="674" class="mono param">fp · cb · data (滑块)</text>
+  <text x="30" y="702" class="mono br">│   └──</text>
+  <text x="112" y="702" class="sans name">数美</text>
+  <text x="242" y="702" class="sans param">设备风控 · 滑块</text>
+
+  <!-- 6. 电商 & 生活 -->
+  <text x="30" y="740" class="mono br">├──</text>
+  <text x="72" y="740" class="sans catG">电商 &amp; 生活</text>
+  <text x="30" y="770" class="mono br">│   ├──</text>
+  <text x="112" y="770" class="sans name">京东</text>
+  <text x="242" y="770" class="mono paramG">h5st v5.3+ · 京东物流</text>
+  <text x="30" y="798" class="mono br">│   └──</text>
+  <text x="112" y="798" class="sans name">美团</text>
+  <text x="242" y="798" class="mono paramG">mtgsig · _token (Web / 小程序)</text>
+
+  <!-- 7. 更多覆盖 -->
+  <text x="30" y="834" class="mono br">└──</text>
+  <text x="72" y="834" class="sans cat">更多覆盖</text>
+  <text x="30" y="862" class="mono br">    └──</text>
+  <text x="112" y="862" class="sans name">知乎 (<tspan class="mono param">x-zse-96</tspan>) · 微博 · 哔哩哔哩 · 网易 BUFF · 雪球 · 猿人学</text>
+</svg>
