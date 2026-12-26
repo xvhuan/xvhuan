@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 880" width="100%" role="img" aria-label="xvhuan works tree">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 908" width="100%" role="img" aria-label="xvhuan works tree">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070b14"/>
@@ -25,7 +25,7 @@
     .muted { font-size: 13px; fill: #64748b; }
   </style>
 
-  <rect x="0.5" y="0.5" width="899" height="879" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0.5" y="0.5" width="899" height="907" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
 
   <!-- Terminal Top Bar -->
   <path d="M 14 1 L 886 1 Q 899 1 899 14 L 899 44 L 1 44 L 1 14 Q 1 1 14 1 Z" fill="#0b1120"/>
@@ -43,8 +43,12 @@
   <text x="30" y="120" class="mono br">├──</text>
   <text x="72" y="120" class="sans cat">字节系</text>
   <text x="30" y="150" class="mono br">│   ├──</text>
-  <text x="112" y="150" class="sans name">抖音</text>
+  <text x="112" y="150" class="sans name">抖音 Web</text>
   <text x="242" y="150" class="mono param">a_bogus · X-Bogus · 滑块 · 直播</text>
+  <text x="30" y="178" class="mono br">│   ├──</text>
+  <text x="112" y="178" class="sans name">抖音 App</text>
+  <text x="242" y="178" class="sans param">纯 Python 七签 · 设备注册 · 作品列表 · 评论与回复 · 直播取流 · 实时弹幕</text>
+  <g transform="translate(0 28)">
   <text x="30" y="178" class="mono br">│   ├──</text>
   <text x="112" y="178" class="mono name">TikTok Web</text>
   <text x="242" y="178" class="mono param">X-Dynosaur · X-Gnarly · X-Bogus</text>
@@ -119,4 +123,5 @@
   <text x="72" y="834" class="sans cat">更多覆盖</text>
   <text x="30" y="862" class="mono br">    └──</text>
   <text x="112" y="862" class="sans name">知乎 (<tspan class="mono param">x-zse-96</tspan>) · 微博 · 哔哩哔哩 · 网易 BUFF · 雪球 · 猿人学</text>
+  </g>
 </svg>
